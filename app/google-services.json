@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251863044674",
+    "project_id": "shoppingapp-13a68",
+    "storage_bucket": "shoppingapp-13a68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251863044674:android:ed45799a7c3beca1dd53db",
+        "android_client_info": {
+          "package_name": "com.example.studentscdulingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8M6nZ44A-iz7PVEvwAOJFz4qI7zsmD1c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

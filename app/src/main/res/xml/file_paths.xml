@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cache directory (temporary files like PDFs, images, etc.) -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Internal storage (app-specific files in /data/data/<package>/files) -->
+    <files-path
+        name="files"
+        path="." />
+
+    <!-- External storage (app-specific folder: /storage/emulated/0/Android/data/<package>/files/) -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- Downloads folder (some devices restrict this) -->
+    <external-path
+        name="external"
+        path="Download/" />
+
+</paths>
